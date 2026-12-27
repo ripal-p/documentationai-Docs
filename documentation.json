@@ -1583,5 +1583,22 @@
   },
   "footer": {
     "copyright": "© 2026 Motion Rental Pty Ltd. All rights reserved."
+  },
+  "seo": {
+    "llms-full-txt:enabled": true,
+    "skill-md:enabled": true,
+    "jsonld": {
+      "organization": {
+        "name": "Motion Rental",
+        "legalName": "Motion Rental Pty Ltd",
+        "url": "https://motionrental.com.au",
+        "logo": "https://blob-cdn.documentation.ai/org-b113723c-4ec0-4560-a010-8d69b3eb5b34/doc-3c286821-cc1e-43b8-809e-79a611c34b13/1779510524733-fh8k6sdzedm-Logo---Lite.svg?auto=format%2Ccompress&w=2500",
+        "sameAs": [
+          "https://facebook.com/MotionRentalAU",
+          "https://www.instagram.com/MotionRentalAU",
+          "https://api.whatsapp.com/send/?phone=61452363110&text=Hi%20there%2C%20Please%20call%20me%20back.%20I%20would%20like%20to%20discuss%20about%20renting%20scooter%20for%20me."
+        ]
+      }
+    }
   }
 }
