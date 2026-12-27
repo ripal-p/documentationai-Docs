@@ -1580,5 +1580,8 @@
   ],
   "search": {
     "strict-dimensions": false
+  },
+  "footer": {
+    "copyright": "© 2026 Motion Rental Pty Ltd. All rights reserved."
   }
 }
